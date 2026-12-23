@@ -107,3 +107,9 @@ pip install tensorflow numpy matplotlib
 
 - Try transfer learning (e.g. MobileNetV2) at a higher resolution.
 - Convert the model to TensorFlow Lite and build a mobile app.
+
+## Author
+
+**Mehedee Hasan Nyeem**
+
+**Data Science Student.**
