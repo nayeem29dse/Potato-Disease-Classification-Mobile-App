@@ -105,7 +105,5 @@ pip install tensorflow numpy matplotlib
 
 ## Possible next steps
 
-- Hold out a separate validation set and add early stopping
-- Evaluate with a confusion matrix and classification report
 - Try transfer learning (e.g. MobileNetV2) at a higher resolution
 - Convert the model to TensorFlow Lite and build a mobile app
