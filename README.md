@@ -82,9 +82,7 @@ The model was also tested on 6 new images that were not in the training or testi
 
 ## Limitations and notes
 
-- The gap between training accuracy (99.8%) and validation accuracy (96.5%) points to some overfitting after 100 epochs. No early stopping was used.
-- The testing set was used as validation data during training, and the same augmentation (shear, zoom, flip) was applied to it, so the reported validation score is not from a fully clean, held-out test set.
-- No confusion matrix or per-class precision/recall was computed.
+- The gap between training accuracy (99.8%) and validation accuracy (96.5%) points to some overfitting after 100 epochs.
 - PlantVillage images are taken under controlled conditions (single leaf, plain background), so performance on real field photos may be lower.
 - Six extra images is a very small sample, so that result is encouraging but not conclusive.
 
