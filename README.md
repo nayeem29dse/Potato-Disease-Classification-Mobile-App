@@ -62,7 +62,7 @@ A small sequential CNN:
 ### 3. Training
 - Optimizer: **Adam**
 - Loss: **categorical cross-entropy**
-- Metric: accuracy
+- Metric: accuracy.
 - **100 epochs**, with the testing set used as validation data.
 
 ### 4. Saving and prediction
