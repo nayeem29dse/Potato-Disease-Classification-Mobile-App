@@ -63,7 +63,7 @@ A small sequential CNN:
 - Optimizer: **Adam**
 - Loss: **categorical cross-entropy**
 - Metric: accuracy
-- **100 epochs**, with the testing set used as validation data
+- **100 epochs**, with the testing set used as validation data.
 
 ### 4. Saving and prediction
 - The model is saved as `potato_cnn.keras`.
